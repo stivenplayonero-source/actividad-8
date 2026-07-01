@@ -1,0 +1,1 @@
+1: autenticacion multifactor (MFA).      2: moderacion de contenido automatizada y humana.    3:cifrado de datos y conexiones seguras.     4:gestion estricta de roles y permisos (RBAC).     5: copias de seguridad y actualizaciones continuas. 

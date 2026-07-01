@@ -1,0 +1,1 @@
+un archivo de texto llamado sistema.txt (por ejemplo, mediante comandos como systeminfo > sistema.txt o tasklist > sistema.txt), la información que guardará y mostrará cada uno de estos comandos principales de Windows     respuesta pregunta 2:Conocer la información del sistema es fundamental para garantizar que el servidor funcione de manera estable, segura y eficiente.
